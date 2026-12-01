@@ -4,8 +4,8 @@
 // hier staat de testinstelling vast in de code, omdat Vercel het bestand ongewijzigd uitserveert.
 window.BLOM_CONFIG = {
   omgeving: 'test',
-  url: 'https://vvvsvgtmslsjegbxppjf.supabase.co',
-  anonKey: 'sb_publishable_NG__lC-SYFruk6q0KO3vsw_adHP5mLa',
+  url: 'https://niet-gekoppeld.invalid',
+  anonKey: 'niet-gekoppeld',
   domein: '@blominterieurs.nl',
   versie: 'test',
   bucket: 'test'
