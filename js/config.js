@@ -1,15 +1,12 @@
-// Verbindingsgegevens. Bij het publiceren schrijft de actie .github/workflows/publiceren.yml
-// dit bestand per adres opnieuw, zodat het adres bepaalt welke database wordt gebruikt:
-//   blominterieurs.github.io/collectiekeuze/       -> Database V1, versie v1
-//   blominterieurs.github.io/collectiekeuze/test/  -> Database V1, versie test
-// versie + bucket: welke versie (test, v1, v2 ...) en dus welke bucket en welke keuzes de app gebruikt.
-// Zonder versie (bucket 'collectie') werkt de app met de oude platte opzet.
-// De 'publishable key' mag openbaar zijn: alle data is afgeschermd met beveiligingsregels.
+// TESTKOPIE (marketingblom/collectiekeuze) voor de proef met Vercel.
+// Deze kopie gebruikt op elke tak alleen de testversie van Database V1, nooit de live data (v1).
+// In het origineel (blominterieurs/collectiekeuze) schrijft de publicatie-actie dit bestand per adres;
+// hier staat de testinstelling vast in de code, omdat Vercel het bestand ongewijzigd uitserveert.
 window.BLOM_CONFIG = {
-  omgeving: 'live',
+  omgeving: 'test',
   url: 'https://vvvsvgtmslsjegbxppjf.supabase.co',
   anonKey: 'sb_publishable_NG__lC-SYFruk6q0KO3vsw_adHP5mLa',
   domein: '@blominterieurs.nl',
-  versie: 'v1',
-  bucket: 'v1'
+  versie: 'test',
+  bucket: 'test'
 };
